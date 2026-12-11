@@ -137,6 +137,34 @@ body {
 .dataset-plot-wide img { max-height: none; }
 .dataset-plot-categories img { aspect-ratio: 1337 / 774; object-fit: contain; }
 
+.dataset-plots.is-gallery { display: block; }
+.is-gallery .dataset-plot[hidden], .dataset-gallery-controls[hidden] { display: none; }
+
+.is-gallery .dataset-plot a {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1337 / 774;
+  flex: none;
+}
+
+.is-gallery .dataset-plot img {
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  min-height: 0;
+}
+
+.dataset-gallery-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: .75rem;
+  margin-top: .75rem;
+}
+
+.dataset-gallery-position { min-width: 4rem; text-align: center; }
+
 @media (max-width: 600px) {
   .dataset-counts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }

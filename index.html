@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="./static/css/index.css">
   <link rel="icon" type="image/svg+xml" href="./static/images/manualbench-icon.svg">
   <script defer src="./static/js/fontawesome.all.min.js"></script>
+  <script defer src="./static/js/dataset-gallery.js"></script>
 </head>
 <body>
 
@@ -114,7 +115,7 @@
       <div><dt>Procedural steps</dt><dd>1.1K</dd></div>
       <div><dt>Dependency edges</dt><dd>1K+</dd></div>
     </dl>
-    <div class="dataset-plots">
+    <div class="dataset-plots" id="dataset-plots">
       <figure class="dataset-plot dataset-plot-wide dataset-plot-categories">
         <a href="./static/images/manual_pie_chart_v10.png" aria-label="View full-size product category chart">
           <img src="./static/images/manual_pie_chart_v10.png" loading="lazy" alt="A two-ring chart breaks down 68 manuals by product category and subtype.">
@@ -139,6 +140,11 @@
         </a>
         <figcaption>Assembly steps per manual, sorted by step count</figcaption>
       </figure>
+    </div>
+    <div class="dataset-gallery-controls" id="dataset-gallery-controls" hidden>
+      <button class="button is-rounded" type="button" data-step="-1" aria-controls="dataset-plots">Previous</button>
+      <span class="dataset-gallery-position" role="status" aria-atomic="true"></span>
+      <button class="button is-rounded" type="button" data-step="1" aria-controls="dataset-plots">Next</button>
     </div>
   </div>
 </section>
