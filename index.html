@@ -7,7 +7,7 @@
   <title>ManualBench: From Assembly to Disassembly - Benchmarking Procedural Reasoning in Multimodal Models</title>
   <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
   <link rel="stylesheet" href="./static/css/bulma.min.css">
-  <link rel="stylesheet" href="./static/css/index.css">
+  <link rel="stylesheet" href="./static/css/index.css?v=dataset-gallery">
   <link rel="icon" type="image/svg+xml" href="./static/images/manualbench-icon.svg">
   <script defer src="./static/js/fontawesome.all.min.js"></script>
   <script defer src="./static/js/dataset-gallery.js"></script>
@@ -115,26 +115,26 @@
       <div><dt>Procedural steps</dt><dd>1.1K</dd></div>
       <div><dt>Dependency edges</dt><dd>1K+</dd></div>
     </dl>
-    <div class="dataset-plots" id="dataset-plots">
+    <div class="dataset-plots is-gallery" id="dataset-plots">
       <figure class="dataset-plot dataset-plot-wide dataset-plot-categories">
         <a href="./static/images/manual_pie_chart_v10.png" aria-label="View full-size product category chart">
           <img src="./static/images/manual_pie_chart_v10.png" loading="lazy" alt="A two-ring chart breaks down 68 manuals by product category and subtype.">
         </a>
         <figcaption>Product categories and subcategories</figcaption>
       </figure>
-      <figure class="dataset-plot">
+      <figure class="dataset-plot" hidden>
         <a href="./static/images/assembly_steps_bar.png" aria-label="View full-size parts distribution chart">
           <img src="./static/images/assembly_steps_bar.png" loading="lazy" alt="Bar chart showing how many manuals have each annotated parts count.">
         </a>
         <figcaption>Parts per manual</figcaption>
       </figure>
-      <figure class="dataset-plot">
+      <figure class="dataset-plot" hidden>
         <a href="./static/images/connectors_distribution.png" aria-label="View full-size connectors distribution chart">
           <img src="./static/images/connectors_distribution.png" loading="lazy" alt="Bar chart showing how many manuals have each annotated connectors count.">
         </a>
         <figcaption>Connectors per manual</figcaption>
       </figure>
-      <figure class="dataset-plot dataset-plot-wide">
+      <figure class="dataset-plot dataset-plot-wide" hidden>
         <a href="./static/images/gt_assembly_steps_distribution.png" aria-label="View full-size assembly steps chart">
           <img src="./static/images/gt_assembly_steps_distribution.png" loading="lazy" alt="Assembly step counts for all 68 manuals, sorted from 24 steps down to one.">
         </a>

@@ -138,7 +138,7 @@ body {
 .dataset-plot-categories img { aspect-ratio: 1337 / 774; object-fit: contain; }
 
 .dataset-plots.is-gallery { display: block; }
-.is-gallery .dataset-plot[hidden], .dataset-gallery-controls[hidden] { display: none; }
+.dataset-plot[hidden], .dataset-gallery-controls[hidden] { display: none !important; }
 
 .is-gallery .dataset-plot a {
   display: grid;
